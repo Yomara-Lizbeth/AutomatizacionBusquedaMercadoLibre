@@ -1,0 +1,79 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "Buscar un iPhone",
+        "description": "",
+        "id": "búsqueda-en-mercado-libre;buscar-un-iphone",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 6368120400,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "que estoy en la página de Mercado Libre",
+            "match": {
+              "location": "MercadoLibreStepDefinitions.que_estoy_en_la_página_de_Mercado_Libre()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3059873600,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "busco el producto \"iPhone 15\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "iPhone 15",
+                  "offset": 19
+                }
+              ],
+              "location": "MercadoLibreStepDefinitions.busco_el_producto(String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 276312900,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "verifico que aparezcan resultados",
+            "match": {
+              "location": "MercadoLibreStepDefinitions.verifico_que_aparezcan_resultados()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@MercadoLibre"
+          }
+        ]
+      }
+    ],
+    "name": "Búsqueda en Mercado Libre",
+    "description": "",
+    "id": "búsqueda-en-mercado-libre",
+    "keyword": "Feature",
+    "uri": "src/test/resources/Automatizacion.feature",
+    "tags": [
+      {
+        "name": "@MercadoLibre",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 3
+        }
+      }
+    ]
+  }
+]

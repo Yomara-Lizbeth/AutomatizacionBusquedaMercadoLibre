@@ -1,0 +1,8 @@
+@MercadoLibre
+Feature: Búsqueda en Mercado Libre
+
+  @MercadoLibre
+  Scenario: Buscar un iPhone                      [90m# src/test/resources/Automatizacion.feature:4[0m
+    [32mGiven [0m[32mque estoy en la página de Mercado Libre[0m [90m# MercadoLibreStepDefinitions.que_estoy_en_la_página_de_Mercado_Libre()[0m
+    [32mWhen [0m[32mbusco el producto "[0m[32m[1miPhone 15[0m[32m"[0m            [90m# MercadoLibreStepDefinitions.busco_el_producto(String)[0m
+    [32mThen [0m[32mverifico que aparezcan resultados[0m        [90m# MercadoLibreStepDefinitions.verifico_que_aparezcan_resultados()[0m
